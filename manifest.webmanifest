@@ -1,0 +1,8 @@
+{
+  "name": "Kiryl Karatsetski — CV Card",
+  "short_name": "Kiryl CV",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f4f2",
+  "theme_color": "#1f2937"
+}
