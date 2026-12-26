@@ -34,6 +34,7 @@ window.CV_PROFILE = {
     "Mentoring & Coaching"
   ],
   links: [
-    { label: "Telegram", handle: "@kkaratsetski", url: "https://t.me/kkaratsetski", icon: "telegram" }
+    { label: "Telegram", handle: "@kkaratsetski", url: "https://t.me/kkaratsetski", icon: "telegram" },
+    { label: "LinkedIn", handle: "in/kkaratsetski", url: "https://www.linkedin.com/in/kkaratsetski/", icon: "linkedin" }
   ]
 };
